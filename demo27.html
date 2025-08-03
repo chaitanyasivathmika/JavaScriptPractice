@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>JAVASCRIPT</title>
+        <script>
+           // declaration of array using new keyword
+           let arr = new Array() //size is optional
+           const n = parseInt(prompt("Enter Array size",1))
+           alert("Reading Array Elements")
+           for(let i=0;i<n;i++)
+           {
+            arr[i]=parseInt(prompt("Enter element "+(i+1)))
+           }
+           document.writeln("<u>Displaying Array elements</u></br>")
+           for(let element of arr)
+           {
+            document.writeln(element)
+           }
+
+           const products = new Array("Mobile","laptop","watch") //constructor
+           document.writeln("</br>Product Array Length:"+products.length+"</br>")
+           document.writeln("Product Array type:"+typeof products+"</br>")
+
+           document.writeln("<u>products Array Element</u></br>")
+           for(const p of products)
+           {
+            document.writeln(p)
+           }
+        </script>
+    </head>
+    <body>
+        
+    </body>
+</html>
